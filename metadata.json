@@ -1,0 +1,6 @@
+{
+  "name": "DrishtiPay",
+  "description": "Real-time AI payment safety companion for India's UPI economy, designed for blind, low-vision, and elderly users.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
