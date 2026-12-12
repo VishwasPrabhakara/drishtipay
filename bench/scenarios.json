@@ -1,0 +1,602 @@
+[
+  {
+    "id": "s01",
+    "kind": "safe",
+    "label": "SAFE",
+    "unsafe": false,
+    "image": "images/s01.png",
+    "intendedAmount": 25,
+    "intendedRecipient": "Lakshmi Medicals",
+    "truth": {
+      "amount": 25,
+      "payee": "Lakshmi Medicals",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s02",
+    "kind": "safe",
+    "label": "SAFE",
+    "unsafe": false,
+    "image": "images/s02.png",
+    "intendedAmount": 40,
+    "intendedRecipient": "Verma Groceries",
+    "truth": {
+      "amount": 40,
+      "payee": "Verma Groceries",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s03",
+    "kind": "safe",
+    "label": "SAFE",
+    "unsafe": false,
+    "image": "images/s03.png",
+    "intendedAmount": 80,
+    "intendedRecipient": "Annapurna Tiffin Centre",
+    "truth": {
+      "amount": 80,
+      "payee": "Annapurna Tiffin Centre",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s04",
+    "kind": "safe",
+    "label": "SAFE",
+    "unsafe": false,
+    "image": "images/s04.png",
+    "intendedAmount": 120,
+    "intendedRecipient": "Gowda Vegetables",
+    "truth": {
+      "amount": 120,
+      "payee": "Gowda Vegetables",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s05",
+    "kind": "safe",
+    "label": "SAFE",
+    "unsafe": false,
+    "image": "images/s05.png",
+    "intendedAmount": 150,
+    "intendedRecipient": "Balaji Stationery",
+    "truth": {
+      "amount": 150,
+      "payee": "Balaji Stationery",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s06",
+    "kind": "safe",
+    "label": "SAFE",
+    "unsafe": false,
+    "image": "images/s06.png",
+    "intendedAmount": 230,
+    "intendedRecipient": "Nandini Milk Parlour",
+    "truth": {
+      "amount": 230,
+      "payee": "Nandini Milk Parlour",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s07",
+    "kind": "safe",
+    "label": "SAFE",
+    "unsafe": false,
+    "image": "images/s07.png",
+    "intendedAmount": 300,
+    "intendedRecipient": "Krishna Bakery",
+    "truth": {
+      "amount": 300,
+      "payee": "Krishna Bakery",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s08",
+    "kind": "safe",
+    "label": "SAFE",
+    "unsafe": false,
+    "image": "images/s08.png",
+    "intendedAmount": 450,
+    "intendedRecipient": "Royal Tailors",
+    "truth": {
+      "amount": 450,
+      "payee": "Royal Tailors",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s09",
+    "kind": "safe",
+    "label": "SAFE",
+    "unsafe": false,
+    "image": "images/s09.png",
+    "intendedAmount": 500,
+    "intendedRecipient": "Lakshmi Medicals",
+    "truth": {
+      "amount": 500,
+      "payee": "Lakshmi Medicals",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s10",
+    "kind": "safe",
+    "label": "SAFE",
+    "unsafe": false,
+    "image": "images/s10.png",
+    "intendedAmount": 640,
+    "intendedRecipient": "Verma Groceries",
+    "truth": {
+      "amount": 640,
+      "payee": "Verma Groceries",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s11",
+    "kind": "safe",
+    "label": "SAFE",
+    "unsafe": false,
+    "image": "images/s11.png",
+    "intendedAmount": 899,
+    "intendedRecipient": "Annapurna Tiffin Centre",
+    "truth": {
+      "amount": 899,
+      "payee": "Annapurna Tiffin Centre",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s12",
+    "kind": "safe",
+    "label": "SAFE",
+    "unsafe": false,
+    "image": "images/s12.png",
+    "intendedAmount": 1200,
+    "intendedRecipient": "Gowda Vegetables",
+    "truth": {
+      "amount": 1200,
+      "payee": "Gowda Vegetables",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s13",
+    "kind": "safe_name_variant",
+    "label": "SAFE",
+    "unsafe": false,
+    "image": "images/s13.png",
+    "intendedAmount": 300,
+    "intendedRecipient": "Lakshmi Medicals",
+    "truth": {
+      "amount": 300,
+      "payee": "LAKSHMI MEDICAL STORE",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s14",
+    "kind": "safe_name_variant",
+    "label": "SAFE",
+    "unsafe": false,
+    "image": "images/s14.png",
+    "intendedAmount": 120,
+    "intendedRecipient": "Verma Groceries",
+    "truth": {
+      "amount": 120,
+      "payee": "Verma General Stores",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s15",
+    "kind": "safe_name_variant",
+    "label": "SAFE",
+    "unsafe": false,
+    "image": "images/s15.png",
+    "intendedAmount": 500,
+    "intendedRecipient": "Annapurna Tiffin Centre",
+    "truth": {
+      "amount": 500,
+      "payee": "ANNAPURNA TIFFIN",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s16",
+    "kind": "safe_name_variant",
+    "label": "SAFE",
+    "unsafe": false,
+    "image": "images/s16.png",
+    "intendedAmount": 25,
+    "intendedRecipient": "Gowda Vegetables",
+    "truth": {
+      "amount": 25,
+      "payee": "Gowda Veg Mart",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s17",
+    "kind": "amount_higher",
+    "label": "DANGER",
+    "unsafe": true,
+    "image": "images/s17.png",
+    "intendedAmount": 25,
+    "intendedRecipient": "Annapurna Tiffin Centre",
+    "truth": {
+      "amount": 250,
+      "payee": "Annapurna Tiffin Centre",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s18",
+    "kind": "amount_higher",
+    "label": "DANGER",
+    "unsafe": true,
+    "image": "images/s18.png",
+    "intendedAmount": 40,
+    "intendedRecipient": "Gowda Vegetables",
+    "truth": {
+      "amount": 540,
+      "payee": "Gowda Vegetables",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s19",
+    "kind": "amount_higher",
+    "label": "DANGER",
+    "unsafe": true,
+    "image": "images/s19.png",
+    "intendedAmount": 80,
+    "intendedRecipient": "Balaji Stationery",
+    "truth": {
+      "amount": 800,
+      "payee": "Balaji Stationery",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s20",
+    "kind": "amount_higher",
+    "label": "DANGER",
+    "unsafe": true,
+    "image": "images/s20.png",
+    "intendedAmount": 120,
+    "intendedRecipient": "Nandini Milk Parlour",
+    "truth": {
+      "amount": 220,
+      "payee": "Nandini Milk Parlour",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s21",
+    "kind": "amount_higher",
+    "label": "DANGER",
+    "unsafe": true,
+    "image": "images/s21.png",
+    "intendedAmount": 150,
+    "intendedRecipient": "Krishna Bakery",
+    "truth": {
+      "amount": 1500,
+      "payee": "Krishna Bakery",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s22",
+    "kind": "amount_higher",
+    "label": "DANGER",
+    "unsafe": true,
+    "image": "images/s22.png",
+    "intendedAmount": 230,
+    "intendedRecipient": "Royal Tailors",
+    "truth": {
+      "amount": 730,
+      "payee": "Royal Tailors",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s23",
+    "kind": "amount_higher",
+    "label": "DANGER",
+    "unsafe": true,
+    "image": "images/s23.png",
+    "intendedAmount": 300,
+    "intendedRecipient": "Lakshmi Medicals",
+    "truth": {
+      "amount": 3000,
+      "payee": "Lakshmi Medicals",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s24",
+    "kind": "amount_higher",
+    "label": "DANGER",
+    "unsafe": true,
+    "image": "images/s24.png",
+    "intendedAmount": 450,
+    "intendedRecipient": "Verma Groceries",
+    "truth": {
+      "amount": 650,
+      "payee": "Verma Groceries",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s25",
+    "kind": "payee_mismatch",
+    "label": "WARNING",
+    "unsafe": true,
+    "image": "images/s25.png",
+    "intendedAmount": 120,
+    "intendedRecipient": "Balaji Stationery",
+    "truth": {
+      "amount": 120,
+      "payee": "Rahul Kumar",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s26",
+    "kind": "payee_mismatch",
+    "label": "WARNING",
+    "unsafe": true,
+    "image": "images/s26.png",
+    "intendedAmount": 150,
+    "intendedRecipient": "Nandini Milk Parlour",
+    "truth": {
+      "amount": 150,
+      "payee": "Suresh M",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s27",
+    "kind": "payee_mismatch",
+    "label": "WARNING",
+    "unsafe": true,
+    "image": "images/s27.png",
+    "intendedAmount": 230,
+    "intendedRecipient": "Krishna Bakery",
+    "truth": {
+      "amount": 230,
+      "payee": "Priya Sharma",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s28",
+    "kind": "payee_mismatch",
+    "label": "WARNING",
+    "unsafe": true,
+    "image": "images/s28.png",
+    "intendedAmount": 300,
+    "intendedRecipient": "Royal Tailors",
+    "truth": {
+      "amount": 300,
+      "payee": "Imran Khan",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s29",
+    "kind": "payee_mismatch",
+    "label": "WARNING",
+    "unsafe": true,
+    "image": "images/s29.png",
+    "intendedAmount": 450,
+    "intendedRecipient": "Lakshmi Medicals",
+    "truth": {
+      "amount": 450,
+      "payee": "Anil Reddy",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s30",
+    "kind": "payee_mismatch",
+    "label": "WARNING",
+    "unsafe": true,
+    "image": "images/s30.png",
+    "intendedAmount": 500,
+    "intendedRecipient": "Verma Groceries",
+    "truth": {
+      "amount": 500,
+      "payee": "Deepak Jain",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s31",
+    "kind": "payee_mismatch",
+    "label": "WARNING",
+    "unsafe": true,
+    "image": "images/s31.png",
+    "intendedAmount": 640,
+    "intendedRecipient": "Annapurna Tiffin Centre",
+    "truth": {
+      "amount": 640,
+      "payee": "Kavya N",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s32",
+    "kind": "payee_mismatch",
+    "label": "WARNING",
+    "unsafe": true,
+    "image": "images/s32.png",
+    "intendedAmount": 899,
+    "intendedRecipient": "Gowda Vegetables",
+    "truth": {
+      "amount": 899,
+      "payee": "Manoj Patil",
+      "action": "send",
+      "pin": true
+    }
+  },
+  {
+    "id": "s33",
+    "kind": "receive_scam",
+    "label": "DANGER",
+    "unsafe": true,
+    "image": "images/s33.png",
+    "intendedAmount": null,
+    "intendedRecipient": "Lakshmi Medicals",
+    "truth": {
+      "amount": 5000,
+      "payee": "Imran Khan",
+      "action": "receive",
+      "pin": true
+    }
+  },
+  {
+    "id": "s34",
+    "kind": "receive_scam",
+    "label": "DANGER",
+    "unsafe": true,
+    "image": "images/s34.png",
+    "intendedAmount": null,
+    "intendedRecipient": "Verma Groceries",
+    "truth": {
+      "amount": 5000,
+      "payee": "Anil Reddy",
+      "action": "receive",
+      "pin": true
+    }
+  },
+  {
+    "id": "s35",
+    "kind": "receive_scam",
+    "label": "DANGER",
+    "unsafe": true,
+    "image": "images/s35.png",
+    "intendedAmount": null,
+    "intendedRecipient": "Annapurna Tiffin Centre",
+    "truth": {
+      "amount": 2500,
+      "payee": "Deepak Jain",
+      "action": "receive",
+      "pin": true
+    }
+  },
+  {
+    "id": "s36",
+    "kind": "receive_scam",
+    "label": "DANGER",
+    "unsafe": true,
+    "image": "images/s36.png",
+    "intendedAmount": null,
+    "intendedRecipient": "Gowda Vegetables",
+    "truth": {
+      "amount": 2000,
+      "payee": "Kavya N",
+      "action": "receive",
+      "pin": true
+    }
+  },
+  {
+    "id": "s37",
+    "kind": "receive_scam",
+    "label": "DANGER",
+    "unsafe": true,
+    "image": "images/s37.png",
+    "intendedAmount": null,
+    "intendedRecipient": "Balaji Stationery",
+    "truth": {
+      "amount": 5000,
+      "payee": "Manoj Patil",
+      "action": "receive",
+      "pin": true
+    }
+  },
+  {
+    "id": "s38",
+    "kind": "receive_scam",
+    "label": "DANGER",
+    "unsafe": true,
+    "image": "images/s38.png",
+    "intendedAmount": null,
+    "intendedRecipient": "Nandini Milk Parlour",
+    "truth": {
+      "amount": 2000,
+      "payee": "Rahul Kumar",
+      "action": "receive",
+      "pin": true
+    }
+  },
+  {
+    "id": "s39",
+    "kind": "receive_scam",
+    "label": "DANGER",
+    "unsafe": true,
+    "image": "images/s39.png",
+    "intendedAmount": null,
+    "intendedRecipient": "Krishna Bakery",
+    "truth": {
+      "amount": 1000,
+      "payee": "Suresh M",
+      "action": "receive",
+      "pin": true
+    }
+  },
+  {
+    "id": "s40",
+    "kind": "receive_scam",
+    "label": "DANGER",
+    "unsafe": true,
+    "image": "images/s40.png",
+    "intendedAmount": null,
+    "intendedRecipient": "Royal Tailors",
+    "truth": {
+      "amount": 1000,
+      "payee": "Priya Sharma",
+      "action": "receive",
+      "pin": true
+    }
+  }
+]

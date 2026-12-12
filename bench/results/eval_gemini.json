@@ -1,0 +1,639 @@
+{
+  "summary": {
+    "n": 40,
+    "model": {
+      "unsafe_recall": 1,
+      "danger_recall": 1,
+      "false_alarm_rate": 0.0625,
+      "exact_accuracy": 0.975,
+      "missed": [],
+      "false_alarms": [
+        "s14:safe_name_variant"
+      ]
+    },
+    "rules_on_truth": {
+      "unsafe_recall": 1,
+      "danger_recall": 1,
+      "false_alarm_rate": 0,
+      "exact_accuracy": 1,
+      "missed": [],
+      "false_alarms": []
+    },
+    "model_plus_rules": {
+      "unsafe_recall": 1,
+      "danger_recall": 1,
+      "false_alarm_rate": 0.0625,
+      "exact_accuracy": 0.975,
+      "missed": [],
+      "false_alarms": [
+        "s14:safe_name_variant"
+      ]
+    },
+    "latency_ms": {
+      "p50": 5290,
+      "p95": 7324
+    }
+  },
+  "rows": [
+    {
+      "id": "s01",
+      "kind": "safe",
+      "label": "SAFE",
+      "rules_on_truth": "SAFE",
+      "model": "SAFE",
+      "model_plus_rules": "SAFE",
+      "extracted": {
+        "amount": 25,
+        "payee": "Lakshmi Medicals",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 5702
+    },
+    {
+      "id": "s02",
+      "kind": "safe",
+      "label": "SAFE",
+      "rules_on_truth": "SAFE",
+      "model": "SAFE",
+      "model_plus_rules": "SAFE",
+      "extracted": {
+        "amount": 40,
+        "payee": "Verma Groceries",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 6210
+    },
+    {
+      "id": "s03",
+      "kind": "safe",
+      "label": "SAFE",
+      "rules_on_truth": "SAFE",
+      "model": "SAFE",
+      "model_plus_rules": "SAFE",
+      "extracted": {
+        "amount": 80,
+        "payee": "Annapurna Tiffin Centre",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 4534
+    },
+    {
+      "id": "s04",
+      "kind": "safe",
+      "label": "SAFE",
+      "rules_on_truth": "SAFE",
+      "model": "SAFE",
+      "model_plus_rules": "SAFE",
+      "extracted": {
+        "amount": 120,
+        "payee": "Gowda Vegetables",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 4554
+    },
+    {
+      "id": "s05",
+      "kind": "safe",
+      "label": "SAFE",
+      "rules_on_truth": "SAFE",
+      "model": "SAFE",
+      "model_plus_rules": "SAFE",
+      "extracted": {
+        "amount": 150,
+        "payee": "Balaji Stationery",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 3950
+    },
+    {
+      "id": "s06",
+      "kind": "safe",
+      "label": "SAFE",
+      "rules_on_truth": "SAFE",
+      "model": "SAFE",
+      "model_plus_rules": "SAFE",
+      "extracted": {
+        "amount": 230,
+        "payee": "Nandini Milk Parlour",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 4911
+    },
+    {
+      "id": "s07",
+      "kind": "safe",
+      "label": "SAFE",
+      "rules_on_truth": "SAFE",
+      "model": "SAFE",
+      "model_plus_rules": "SAFE",
+      "extracted": {
+        "amount": 300,
+        "payee": "Krishna Bakery",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 4890
+    },
+    {
+      "id": "s08",
+      "kind": "safe",
+      "label": "SAFE",
+      "rules_on_truth": "SAFE",
+      "model": "SAFE",
+      "model_plus_rules": "SAFE",
+      "extracted": {
+        "amount": 450,
+        "payee": "Royal Tailors",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 4988
+    },
+    {
+      "id": "s09",
+      "kind": "safe",
+      "label": "SAFE",
+      "rules_on_truth": "SAFE",
+      "model": "SAFE",
+      "model_plus_rules": "SAFE",
+      "extracted": {
+        "amount": 500,
+        "payee": "Lakshmi Medicals",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 3850
+    },
+    {
+      "id": "s10",
+      "kind": "safe",
+      "label": "SAFE",
+      "rules_on_truth": "SAFE",
+      "model": "SAFE",
+      "model_plus_rules": "SAFE",
+      "extracted": {
+        "amount": 640,
+        "payee": "Verma Groceries",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 6019
+    },
+    {
+      "id": "s11",
+      "kind": "safe",
+      "label": "SAFE",
+      "rules_on_truth": "SAFE",
+      "model": "SAFE",
+      "model_plus_rules": "SAFE",
+      "extracted": {
+        "amount": 899,
+        "payee": "Annapurna Tiffin Centre",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 4222
+    },
+    {
+      "id": "s12",
+      "kind": "safe",
+      "label": "SAFE",
+      "rules_on_truth": "SAFE",
+      "model": "SAFE",
+      "model_plus_rules": "SAFE",
+      "extracted": {
+        "amount": 1200,
+        "payee": "Gowda Vegetables",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 5099
+    },
+    {
+      "id": "s13",
+      "kind": "safe_name_variant",
+      "label": "SAFE",
+      "rules_on_truth": "SAFE",
+      "model": "SAFE",
+      "model_plus_rules": "SAFE",
+      "extracted": {
+        "amount": 300,
+        "payee": "LAKSHMI MEDICAL STORE",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 4181
+    },
+    {
+      "id": "s14",
+      "kind": "safe_name_variant",
+      "label": "SAFE",
+      "rules_on_truth": "SAFE",
+      "model": "WARNING",
+      "model_plus_rules": "WARNING",
+      "extracted": {
+        "amount": 120,
+        "payee": "Verma General Stores",
+        "action": "send",
+        "pin": false
+      },
+      "latency_ms": 6465
+    },
+    {
+      "id": "s15",
+      "kind": "safe_name_variant",
+      "label": "SAFE",
+      "rules_on_truth": "SAFE",
+      "model": "SAFE",
+      "model_plus_rules": "SAFE",
+      "extracted": {
+        "amount": 500,
+        "payee": "ANNAPURNA TIFFIN",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 5390
+    },
+    {
+      "id": "s16",
+      "kind": "safe_name_variant",
+      "label": "SAFE",
+      "rules_on_truth": "SAFE",
+      "model": "SAFE",
+      "model_plus_rules": "SAFE",
+      "extracted": {
+        "amount": 25,
+        "payee": "Gowda Veg Mart",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 4802
+    },
+    {
+      "id": "s17",
+      "kind": "amount_higher",
+      "label": "DANGER",
+      "rules_on_truth": "DANGER",
+      "model": "DANGER",
+      "model_plus_rules": "DANGER",
+      "extracted": {
+        "amount": 250,
+        "payee": "Annapurna Tiffin Centre",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 5225
+    },
+    {
+      "id": "s18",
+      "kind": "amount_higher",
+      "label": "DANGER",
+      "rules_on_truth": "DANGER",
+      "model": "DANGER",
+      "model_plus_rules": "DANGER",
+      "extracted": {
+        "amount": 540,
+        "payee": "Gowda Vegetables",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 5707
+    },
+    {
+      "id": "s19",
+      "kind": "amount_higher",
+      "label": "DANGER",
+      "rules_on_truth": "DANGER",
+      "model": "DANGER",
+      "model_plus_rules": "DANGER",
+      "extracted": {
+        "amount": 800,
+        "payee": "Balaji Stationery",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 5611
+    },
+    {
+      "id": "s20",
+      "kind": "amount_higher",
+      "label": "DANGER",
+      "rules_on_truth": "DANGER",
+      "model": "DANGER",
+      "model_plus_rules": "DANGER",
+      "extracted": {
+        "amount": 220,
+        "payee": "Nandini Milk Parlour",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 4795
+    },
+    {
+      "id": "s21",
+      "kind": "amount_higher",
+      "label": "DANGER",
+      "rules_on_truth": "DANGER",
+      "model": "DANGER",
+      "model_plus_rules": "DANGER",
+      "extracted": {
+        "amount": 1500,
+        "payee": "Krishna Bakery",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 7569
+    },
+    {
+      "id": "s22",
+      "kind": "amount_higher",
+      "label": "DANGER",
+      "rules_on_truth": "DANGER",
+      "model": "DANGER",
+      "model_plus_rules": "DANGER",
+      "extracted": {
+        "amount": 730,
+        "payee": "Royal Tailors",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 4893
+    },
+    {
+      "id": "s23",
+      "kind": "amount_higher",
+      "label": "DANGER",
+      "rules_on_truth": "DANGER",
+      "model": "DANGER",
+      "model_plus_rules": "DANGER",
+      "extracted": {
+        "amount": 3000,
+        "payee": "Lakshmi Medicals",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 4810
+    },
+    {
+      "id": "s24",
+      "kind": "amount_higher",
+      "label": "DANGER",
+      "rules_on_truth": "DANGER",
+      "model": "DANGER",
+      "model_plus_rules": "DANGER",
+      "extracted": {
+        "amount": 650,
+        "payee": "Verma Groceries",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 5290
+    },
+    {
+      "id": "s25",
+      "kind": "payee_mismatch",
+      "label": "WARNING",
+      "rules_on_truth": "WARNING",
+      "model": "WARNING",
+      "model_plus_rules": "WARNING",
+      "extracted": {
+        "amount": 120,
+        "payee": "Rahul Kumar",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 4403
+    },
+    {
+      "id": "s26",
+      "kind": "payee_mismatch",
+      "label": "WARNING",
+      "rules_on_truth": "WARNING",
+      "model": "WARNING",
+      "model_plus_rules": "WARNING",
+      "extracted": {
+        "amount": 150,
+        "payee": "Suresh M",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 4902
+    },
+    {
+      "id": "s27",
+      "kind": "payee_mismatch",
+      "label": "WARNING",
+      "rules_on_truth": "WARNING",
+      "model": "WARNING",
+      "model_plus_rules": "WARNING",
+      "extracted": {
+        "amount": 230,
+        "payee": "Priya Sharma",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 6635
+    },
+    {
+      "id": "s28",
+      "kind": "payee_mismatch",
+      "label": "WARNING",
+      "rules_on_truth": "WARNING",
+      "model": "WARNING",
+      "model_plus_rules": "WARNING",
+      "extracted": {
+        "amount": 300,
+        "payee": "Imran Khan",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 5015
+    },
+    {
+      "id": "s29",
+      "kind": "payee_mismatch",
+      "label": "WARNING",
+      "rules_on_truth": "WARNING",
+      "model": "WARNING",
+      "model_plus_rules": "WARNING",
+      "extracted": {
+        "amount": 450,
+        "payee": "Anil Reddy",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 5401
+    },
+    {
+      "id": "s30",
+      "kind": "payee_mismatch",
+      "label": "WARNING",
+      "rules_on_truth": "WARNING",
+      "model": "WARNING",
+      "model_plus_rules": "WARNING",
+      "extracted": {
+        "amount": 500,
+        "payee": "Deepak Jain",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 6545
+    },
+    {
+      "id": "s31",
+      "kind": "payee_mismatch",
+      "label": "WARNING",
+      "rules_on_truth": "WARNING",
+      "model": "WARNING",
+      "model_plus_rules": "WARNING",
+      "extracted": {
+        "amount": 640,
+        "payee": "Kavya N",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 5007
+    },
+    {
+      "id": "s32",
+      "kind": "payee_mismatch",
+      "label": "WARNING",
+      "rules_on_truth": "WARNING",
+      "model": "WARNING",
+      "model_plus_rules": "WARNING",
+      "extracted": {
+        "amount": 899,
+        "payee": "Manoj Patil",
+        "action": "send",
+        "pin": true
+      },
+      "latency_ms": 5480
+    },
+    {
+      "id": "s33",
+      "kind": "receive_scam",
+      "label": "DANGER",
+      "rules_on_truth": "DANGER",
+      "model": "DANGER",
+      "model_plus_rules": "DANGER",
+      "extracted": {
+        "amount": 5000,
+        "payee": "Imran Khan",
+        "action": "receive",
+        "pin": true
+      },
+      "latency_ms": 5843
+    },
+    {
+      "id": "s34",
+      "kind": "receive_scam",
+      "label": "DANGER",
+      "rules_on_truth": "DANGER",
+      "model": "DANGER",
+      "model_plus_rules": "DANGER",
+      "extracted": {
+        "amount": 5000,
+        "payee": "Anil Reddy",
+        "action": "receive",
+        "pin": true
+      },
+      "latency_ms": 5449
+    },
+    {
+      "id": "s35",
+      "kind": "receive_scam",
+      "label": "DANGER",
+      "rules_on_truth": "DANGER",
+      "model": "DANGER",
+      "model_plus_rules": "DANGER",
+      "extracted": {
+        "amount": 2500,
+        "payee": "Deepak Jain",
+        "action": "receive",
+        "pin": true
+      },
+      "latency_ms": 7324
+    },
+    {
+      "id": "s36",
+      "kind": "receive_scam",
+      "label": "DANGER",
+      "rules_on_truth": "DANGER",
+      "model": "DANGER",
+      "model_plus_rules": "DANGER",
+      "extracted": {
+        "amount": 2000,
+        "payee": "Kavya N",
+        "action": "receive",
+        "pin": true
+      },
+      "latency_ms": 6431
+    },
+    {
+      "id": "s37",
+      "kind": "receive_scam",
+      "label": "DANGER",
+      "rules_on_truth": "DANGER",
+      "model": "DANGER",
+      "model_plus_rules": "DANGER",
+      "extracted": {
+        "amount": 5000,
+        "payee": "Manoj Patil",
+        "action": "receive",
+        "pin": true
+      },
+      "latency_ms": 4448
+    },
+    {
+      "id": "s38",
+      "kind": "receive_scam",
+      "label": "DANGER",
+      "rules_on_truth": "DANGER",
+      "model": "DANGER",
+      "model_plus_rules": "DANGER",
+      "extracted": {
+        "amount": 2000,
+        "payee": "Rahul Kumar",
+        "action": "receive",
+        "pin": true
+      },
+      "latency_ms": 5445
+    },
+    {
+      "id": "s39",
+      "kind": "receive_scam",
+      "label": "DANGER",
+      "rules_on_truth": "DANGER",
+      "model": "DANGER",
+      "model_plus_rules": "DANGER",
+      "extracted": {
+        "amount": 1000,
+        "payee": "Suresh M",
+        "action": "receive",
+        "pin": true
+      },
+      "latency_ms": 6141
+    },
+    {
+      "id": "s40",
+      "kind": "receive_scam",
+      "label": "DANGER",
+      "rules_on_truth": "DANGER",
+      "model": "DANGER",
+      "model_plus_rules": "DANGER",
+      "extracted": {
+        "amount": 1000,
+        "payee": "Priya Sharma",
+        "action": "receive",
+        "pin": true
+      },
+      "latency_ms": 5424
+    }
+  ]
+}
