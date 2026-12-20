@@ -151,3 +151,11 @@ export interface DemoScenario {
   imageUrl: string;
   mockResult: MultilingualResult;
 }
+
+// One entry in the multi-agent reasoning trace
+export interface AgentTraceLog {
+  agentName: string;
+  action: string;
+  timestamp: string;
+  status: "info" | "warning" | "success" | "danger";
+}

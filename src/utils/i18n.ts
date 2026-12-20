@@ -65,16 +65,16 @@ export const TRANSLATIONS: Record<string, Record<string, string>> = {
     GU: "સુરક્ષા માર્ગદર્શિકા",
     ML: "സുരക്ഷാ ഗൈഡ്"
   },
-  tabJudgeDemo: {
-    EN: "🏆 Run Judge Demo",
-    HI: "🏆 जज डेमो पैनल",
-    KN: "🏆 ಜಡ್ಜ್ ಡೆಮೊ ಪ್ಯಾನಲ್",
-    TA: "🏆 நடுவர் டெமோ",
-    TE: "🏆 జడ్జ్ డెమో",
-    MR: "🏆 जज डेम्रो",
-    BN: "🏆 জাজ ডেমো",
-    GU: "🏆 જજ ડેમો",
-    ML: "🏆 ജഡ്ജ് ഡെമോ"
+  tabGuidedDemo: {
+    EN: "▶ Guided Demo",
+    HI: "▶ गाइडेड डेमो",
+    KN: "▶ ಮಾರ್ಗದರ್ಶಿ ಡೆಮೊ",
+    TA: "▶ வழிகாட்டும் டெமோ",
+    TE: "▶ గైడెడ్ డెమో",
+    MR: "▶ गाइडेड डेमो",
+    BN: "▶ গাইডেড ডেমো",
+    GU: "▶ ગાઇડેડ ડેમો",
+    ML: "▶ ഗൈഡഡ് ഡെമോ"
   },
   step1Header: {
     EN: "1. Record Expected Transaction",
@@ -503,7 +503,7 @@ export const getVoiceMismatchNextAction = (lang: string): string => {
   }
 };
 
-export const getJudgeDemoSwitchMessage = (type: "payment" | "shopshield" | "self_error", lang: string): string => {
+export const getGuidedDemoSwitchMessage = (type: "payment" | "shopshield" | "self_error", lang: string): string => {
   switch (type) {
     case "payment":
       switch (lang) {
@@ -544,7 +544,7 @@ export const getJudgeDemoSwitchMessage = (type: "payment" | "shopshield" | "self
   }
 };
 
-export const getJudgeDemoSmsDispatchedMessage = (lang: string): string => {
+export const getGuidedDemoSmsDispatchedMessage = (lang: string): string => {
   switch (lang) {
     case "HI": return "आपातकालीन संदेश संरक्षक को भेज दिया गया है।";
     case "KN": return "ತುರ್ತು ಸಂದೇಶವನ್ನು ಕಳುಹಿಸಲಾಗಿದೆ.";
@@ -558,7 +558,7 @@ export const getJudgeDemoSmsDispatchedMessage = (lang: string): string => {
   }
 };
 
-export const getJudgeDemoSaveIncidentMessage = (lang: string): string => {
+export const getGuidedDemoSaveIncidentMessage = (lang: string): string => {
   switch (lang) {
     case "HI": return "धोखाधड़ी की रसीद इतिहास टैब में सफलतापूर्वक सहेज ली गई है।";
     case "KN": return "ತಡೆಯಲಾದ ಘಟನೆಯನ್ನು ಇತಿಹಾಸ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಯಶಸ್ವಿಯಾಗಿ ಉಳಿಸಲಾಗಿದೆ.";

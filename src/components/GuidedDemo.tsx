@@ -11,18 +11,18 @@ import { RiskScorePanel } from "./RiskScorePanel";
 import { PaymentAutopsy } from "./PaymentAutopsy";
 import { SpokenReceipt, DrishtiVerdict } from "../types";
 import { 
-  getJudgeDemoSwitchMessage, 
-  getJudgeDemoSmsDispatchedMessage, 
-  getJudgeDemoSaveIncidentMessage 
+  getGuidedDemoSwitchMessage, 
+  getGuidedDemoSmsDispatchedMessage, 
+  getGuidedDemoSaveIncidentMessage 
 } from "../utils/i18n";
 
-interface JudgeDemoProps {
+interface GuidedDemoProps {
   onSaveIncident: (incident: SpokenReceipt) => void;
   lang: string;
   autoStart?: boolean;
 }
 
-export const JudgeDemo: React.FC<JudgeDemoProps> = ({ onSaveIncident, lang, autoStart = false }) => {
+export const GuidedDemo: React.FC<GuidedDemoProps> = ({ onSaveIncident, lang, autoStart = false }) => {
   const [isPlaying, setIsPlaying] = useState(false);
   const [demoType, setDemoType] = useState<"payment" | "shopshield" | "self_error">("payment");
   const [currentStep, setCurrentStep] = useState<number>(0);
@@ -491,12 +491,12 @@ export const JudgeDemo: React.FC<JudgeDemoProps> = ({ onSaveIncident, lang, auto
     }
     
     setIncidentSaved(true);
-    speak(getJudgeDemoSaveIncidentMessage(lang));
+    speak(getGuidedDemoSaveIncidentMessage(lang));
   };
 
   const handleSendGuardianSms = () => {
     setGuardianSmsSent(true);
-    speak(getJudgeDemoSmsDispatchedMessage(lang));
+    speak(getGuidedDemoSmsDispatchedMessage(lang));
   };
 
   const handleScrollToDemo = () => {
@@ -519,7 +519,7 @@ export const JudgeDemo: React.FC<JudgeDemoProps> = ({ onSaveIncident, lang, auto
           </div>
           <h2 className="text-xl md:text-2xl font-black text-white tracking-tight flex items-center gap-2">
             <Sparkles className="text-amber-400 h-6 w-6 shrink-0" />
-            {lang === "HI" ? "सिनेमैटिक जज डेमो: भारत का प्रथम एआई सुरक्षा गार्ड" : "Cinematic Judge Demo: India's 1st Multimodal Payment Guard"}
+            {lang === "HI" ? "गाइडेड डेमो: एआई भुगतान सुरक्षा गार्ड" : "Guided Demo: Multimodal Payment Guard"}
           </h2>
           <p className="text-xs text-stone-400 mt-1 max-w-2xl leading-relaxed">
             {lang === "HI"
@@ -533,7 +533,7 @@ export const JudgeDemo: React.FC<JudgeDemoProps> = ({ onSaveIncident, lang, auto
               onClick={() => {
                 setDemoType("payment");
                 stopDemo();
-                speak(getJudgeDemoSwitchMessage("payment", lang));
+                speak(getGuidedDemoSwitchMessage("payment", lang));
               }}
               className={`px-4 py-3 rounded-2xl text-[11px] md:text-xs font-black uppercase tracking-wider transition ${
                 demoType === "payment"
@@ -547,7 +547,7 @@ export const JudgeDemo: React.FC<JudgeDemoProps> = ({ onSaveIncident, lang, auto
               onClick={() => {
                 setDemoType("shopshield");
                 stopDemo();
-                speak(getJudgeDemoSwitchMessage("shopshield", lang));
+                speak(getGuidedDemoSwitchMessage("shopshield", lang));
               }}
               className={`px-4 py-3 rounded-2xl text-[11px] md:text-xs font-black uppercase tracking-wider transition ${
                 demoType === "shopshield"
@@ -561,7 +561,7 @@ export const JudgeDemo: React.FC<JudgeDemoProps> = ({ onSaveIncident, lang, auto
               onClick={() => {
                 setDemoType("self_error");
                 stopDemo();
-                speak(getJudgeDemoSwitchMessage("self_error", lang));
+                speak(getGuidedDemoSwitchMessage("self_error", lang));
               }}
               className={`px-4 py-3 rounded-2xl text-[11px] md:text-xs font-black uppercase tracking-wider transition ${
                 demoType === "self_error"
@@ -577,12 +577,12 @@ export const JudgeDemo: React.FC<JudgeDemoProps> = ({ onSaveIncident, lang, auto
         <div className="shrink-0 flex gap-2">
           {!isPlaying ? (
             <button
-              id="start-judge-demo-btn"
+              id="start-guided-demo-btn"
               onClick={startDemo}
               className="bg-amber-400 hover:bg-amber-500 text-stone-950 font-black px-6 py-4 rounded-2xl flex items-center gap-2.5 text-xs uppercase tracking-wider transition-all shadow-md shadow-amber-400/10 hover:shadow-amber-400/20 active:scale-[0.98] ring-4 ring-amber-400/30 animate-pulse"
             >
               <Play className="h-4.5 w-4.5 fill-current shrink-0" />
-              {lang === "HI" ? "जज डेमो रन करें" : "Run Judge Demo"}
+              {lang === "HI" ? "गाइडेड डेमो चलाएं" : "Run Guided Demo"}
             </button>
           ) : (
             <button
@@ -596,7 +596,7 @@ export const JudgeDemo: React.FC<JudgeDemoProps> = ({ onSaveIncident, lang, auto
         </div>
       </div>
 
-      {/* Interactive Cinematic Progress Monitor */}
+      {/* Demo progress */}
       {isPlaying && (
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 animate-fade-in">
           {/* Steps Timeline Grid */}
@@ -754,7 +754,7 @@ export const JudgeDemo: React.FC<JudgeDemoProps> = ({ onSaveIncident, lang, auto
               </p>
             </div>
 
-            {/* Highly clear, Hackathon Video-Friendly Summary Card */}
+            {/* Summary card */}
             <div className="bg-stone-950 border-2 border-rose-500 rounded-2xl p-6 space-y-4 max-w-xl mx-auto shadow-[0_0_30px_rgba(220,38,38,0.2)]">
               <div className="flex items-center gap-2 pb-2.5 border-b border-stone-850 justify-center">
                 <Shield className="h-5 w-5 text-rose-500 fill-rose-500/10" />
@@ -813,10 +813,10 @@ export const JudgeDemo: React.FC<JudgeDemoProps> = ({ onSaveIncident, lang, auto
               </p>
             </div>
 
-            {/* Memorable Summary Stats Card for Judges */}
+            {/* Demo summary stats */}
             <div className="bg-gradient-to-r from-rose-950/30 to-stone-950 p-5 rounded-2xl border border-rose-900/40 space-y-3.5 shadow-xl">
               <h3 className="text-xs font-black uppercase tracking-widest text-amber-400 flex items-center gap-2 font-mono">
-                <Sparkles className="h-4 w-4 text-amber-400" /> Hackathon Judge Evaluation Stats
+                <Sparkles className="h-4 w-4 text-amber-400" /> Demo Summary
               </h3>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-3.5">
                 <div className="bg-stone-900/90 p-3.5 rounded-xl border border-stone-800 text-center">
@@ -1043,14 +1043,14 @@ export const JudgeDemo: React.FC<JudgeDemoProps> = ({ onSaveIncident, lang, auto
         </div>
       )}
 
-      {/* JUDGES 'WHY WE WIN' PREMIUM BENTO GRID PANEL */}
+      {/* How DrishtiPay works */}
       <div className="bg-stone-900 border border-stone-800 rounded-3xl p-6 md:p-8 space-y-6 mt-10">
         <div className="border-b border-stone-800 pb-4">
           <span className="px-2.5 py-0.5 bg-amber-400 text-stone-950 rounded-full text-[9px] font-black uppercase tracking-wider font-mono">
-            HACKATHON COMPETITIVE ADVANTAGE
+            HOW IT WORKS
           </span>
           <h3 className="text-xl md:text-2xl font-black text-white mt-2 flex items-center gap-2">
-            🏆 Why DrishtiPay Wins — Core Architectural Superiority
+            Design highlights
           </h3>
           <p className="text-xs text-stone-400 mt-1 leading-relaxed">
             DrishtiPay goes beyond accessibility text-to-speech readers to build an autonomous contextual trust guardian.
