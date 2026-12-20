@@ -33,7 +33,7 @@ import { audioService } from "./utils/audio";
 import { TrustGraph } from "./components/TrustGraph";
 import { RiskScorePanel } from "./components/RiskScorePanel";
 import { WhyDifferent } from "./components/WhyDifferent";
-import { JudgeDemo } from "./components/JudgeDemo";
+import { GuidedDemo } from "./components/GuidedDemo";
 import { ShopShieldPanel } from "./components/ShopShieldPanel";
 import { PaymentAutopsy } from "./components/PaymentAutopsy";
 import { parseVoiceIntent, StructuredIntent } from "./utils/intentParser";
@@ -45,7 +45,7 @@ export default function App() {
   const [highContrast, setHighContrast] = useState<boolean>(true);
   const [activeTab, setActiveTab] = useState<string>("scan");
   
-  // High-impact judge demo and stop overlay states
+  // Guided demo and stop overlay states
   const [autoPlayDemo, setAutoPlayDemo] = useState<boolean>(false);
   const [showDangerOverlay, setShowDangerOverlay] = useState<boolean>(false);
   
@@ -633,14 +633,14 @@ export default function App() {
           {/* Controls Bar: Lang Select & Contrast toggle */}
           <div className="flex flex-wrap items-center gap-2.5 self-stretch sm:self-auto justify-end">
             
-            {/* Run 60-Sec Judge Demo Fast Track */}
+            {/* Start the 60-second guided demo */}
             <button
               onClick={() => {
                 setActiveTab("demo");
                 setAutoPlayDemo(true);
-                audioService.speak("Triggering cinematic sixty second judge demo.", 1.0, lang);
+                audioService.speak("Starting the sixty second guided demo.", 1.0, lang);
                 setTimeout(() => {
-                  const btn = document.getElementById("start-judge-demo-btn");
+                  const btn = document.getElementById("start-guided-demo-btn");
                   if (btn) {
                     btn.scrollIntoView({ behavior: "smooth", block: "center" });
                     btn.classList.add("ring-8", "ring-amber-400", "scale-105");
@@ -652,7 +652,7 @@ export default function App() {
               }}
               className="px-3 py-1.5 bg-gradient-to-r from-amber-400 to-amber-500 hover:brightness-105 text-stone-950 rounded-xl text-[10px] font-black uppercase tracking-wider flex items-center gap-1.5 shadow-lg animate-pulse"
             >
-              🏆 Run Judge Demo
+              ▶ Run Guided Demo
             </button>
 
             {/* Language dropdown */}
@@ -721,7 +721,7 @@ export default function App() {
           {[
             { id: "scan", label: t("tabScan", "Payment Guardian"), icon: Camera },
             { id: "shopshield", label: t("tabShopShield", "ShopShield Mode"), icon: ShieldCheck },
-            { id: "demo", label: t("tabJudgeDemo", "🏆 Run Judge Demo"), icon: Sparkles },
+            { id: "demo", label: t("tabGuidedDemo", "▶ Guided Demo"), icon: Sparkles },
             { id: "agents", label: t("tabAgents", "Multi-Agent Control"), icon: Cpu },
             { id: "receipts", label: t("tabReceipts", "Receipts History"), icon: Clock },
             { id: "guide", label: t("tabGuide", "Safety Guide"), icon: BookOpen }
@@ -856,7 +856,7 @@ export default function App() {
                   )}
                 </div>
 
-                {/* Simulated Clickable Speech Prompts (Bulletproof Backup & Quick Judge Demo) */}
+                {/* Simulated Clickable Speech Prompts (fallback when the microphone is unavailable) */}
                 <div className="space-y-2">
                   <div className="flex justify-between items-center">
                     <span className="text-[9px] text-stone-400 font-black uppercase tracking-wider">
@@ -1353,10 +1353,10 @@ export default function App() {
           />
         )}
 
-        {/* Tab 1.5: Flagship Cinematic Judge Demo Console */}
+        {/* Tab 1.5: Guided demo */}
         {activeTab === "demo" && (
           <div className="space-y-4">
-            <JudgeDemo 
+            <GuidedDemo 
               lang={lang} 
               autoStart={autoPlayDemo}
               onSaveIncident={(incident) => {
@@ -1718,7 +1718,7 @@ export default function App() {
               </h2>
             </div>
 
-            {/* Highly clear, Hackathon Video-Friendly Summary Card */}
+            {/* Summary card */}
             <div className="bg-stone-950 border-2 border-rose-500 rounded-2xl p-6 space-y-4 max-w-xl mx-auto shadow-[0_0_30px_rgba(220,38,38,0.2)]">
               <div className="flex items-center gap-2 pb-2.5 border-b border-stone-850 justify-center">
                 <Shield className="h-5 w-5 text-rose-500 fill-rose-500/10" />

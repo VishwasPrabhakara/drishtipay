@@ -24,7 +24,7 @@ UPI fraud and accidental payment mistakes often happen in the final seconds befo
 - Multi-agent reasoning panel
 - Guardian alert preview and blocked-incident report
 - Multilingual safety warnings and voice test
-- Demo mode for reliable judging
+- Guided demo mode that walks through each scam scenario
 
 ## Trust Chain
 
@@ -142,18 +142,7 @@ gcloud run deploy drishtipay --source . --region asia-south1 --allow-unauthentic
 - Vite
 - Express
 - Gemini API via `@google/genai`
-- AI Studio app export
-
-## Alignment With Hackathon Track
-
-DrishtiPay fits the mobile-first multimodal AI track:
-
-- camera and screenshot understanding
-- voice-first interaction
-- agentic safety workflow
-- India-specific UPI use case
-- local-first safety heuristics for sensitive checks
-- Gemini-powered multimodal reasoning
+- Vitest, GitHub Actions, Docker / Cloud Run
 
 ## Run Locally
 
@@ -163,11 +152,10 @@ Prerequisites: Node.js
 npm install
 ```
 
-Create `.env.local`:
+Copy `.env.example` to `.env.local` and add your Gemini API key:
 
-```text
-GEMINI_API_KEY="your_api_key_here"
-APP_URL="http://localhost:3000"
+```bash
+cp .env.example .env.local
 ```
 
 Run:
@@ -185,3 +173,7 @@ https://ai.studio/apps/b66f3cf1-839a-47e0-a951-22615d3c61b9
 ## Safety Note
 
 DrishtiPay provides risk detection and guidance. It does not guarantee that a payment is safe. When confidence is low, the app asks users to rescan, verify with the shopkeeper, or alert a guardian.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
